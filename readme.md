@@ -28,7 +28,7 @@ Sistema Operativo: Windows, macOS o Linux.
 
 # Instalación y Ejecución
 
-Sigue estos pasos para ejecutar el proyecto localmente:
+Sigua estos pasos para ejecutar el proyecto localmente:
 
 1. Clonar el repositorio
 
